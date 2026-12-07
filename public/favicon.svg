@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <clipPath id="brandSquareClip">
+      <rect x="8" y="8" width="33" height="33" rx="6" />
+    </clipPath>
+  </defs>
+
+  <!-- 素绢墨线方笺（画境之方） -->
+  <rect x="8" y="8" width="33" height="33" rx="6" fill="#f8f4ec" stroke="#3a2f28" stroke-width="2.6" />
+
+  <!-- 莫兰迪陶土红圆轮（朱印之圆） -->
+  <circle cx="39" cy="39" r="17.5" fill="#9c4b41" stroke="#3a2f28" stroke-width="2.6" />
+
+  <!-- 方圆交叠区：松烟深墨 -->
+  <g clip-path="url(#brandSquareClip)">
+    <circle cx="39" cy="39" r="17.5" fill="#3a2f28" />
+  </g>
+
+  <!-- 统一深褐墨线收边 -->
+  <rect x="8" y="8" width="33" height="33" rx="6" fill="none" stroke="#3a2f28" stroke-width="2.6" />
+  <circle cx="39" cy="39" r="17.5" fill="none" stroke="#3a2f28" stroke-width="2.6" />
+</svg>
